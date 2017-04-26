@@ -1,0 +1,13 @@
+Welcome to the Data-Science wiki!
+
+This project shows the python implementation of data science algorithms.
+The algorithms are inspired by the famous machine learning course of Andrew Ng (https://www.coursera.org/learn/machine-learning) and the supplemental material of Rasbt Machine Learning Book (https://github.com/rasbt/python-machine-learning-book), which I highly recommend.
+
+To see this you must be familiar with jupyter-notebook (http://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/what_is_jupyter.html) and with scientific python.
+The following libraries are needed:
+python >= 3.0, numpy >= 1.10, scipy>= 0.17, matplotlib>=1.5.1, 'sklearn>= 0.17.1 and pandas >=0.17.1
+
+
+
+WARNING: This project is just started and contains a limited set of examples, but this will be grow with time.
+
