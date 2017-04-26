@@ -8,6 +8,15 @@ The following libraries are needed:
 python >= 3.0, numpy >= 1.10, scipy>= 0.17, matplotlib>=1.5.1, 'sklearn>= 0.17.1 and pandas >=0.17.1
 
 
+Examples are readable with jupyter-notebook:
+
+1. Logistic regression:
+https://github.com/trangel/Data-Science/blob/master/logistic-regression.ipynb
+The basic theory is well explained by Andrew Ng:
+https://www.coursera.org/learn/machine-learning/home/week/3
+
+2. Work in progress...
+
 
 WARNING: This project is just started and contains a limited set of examples, but this will be grow with time.
 
