@@ -13,11 +13,6 @@ Examples are readable with jupyter-notebook:
 
 1. Logistic regression. See basic theory in Andrew Ng course [<a href="https://www.coursera.org/learn/machine-learning/home/week/3">click</a>].
 
-1. <a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression.ipynb"> logistic-regression.ipynb </a>
-Logistic regression algorithm for 2 variables with Pandas.
-
-
-
 <p>
 1. Logistic Regression: <br />
 <ul>
@@ -30,9 +25,5 @@ Logistic regression algorithm for 2 variables with Pandas.
 </ul>
 </p>
 
-
-Work in progress...
-
-
-WARNING: This project is just started and contains a limited set of examples, but this will be grow with time.
+Work in progress.
 
