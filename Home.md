@@ -13,7 +13,7 @@ Examples are readable with jupyter-notebook:
 
 * Logistic regression:
 
-1. <a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression.ipynb"> Example 1 </a>
+1. <a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression.ipynb"> logistic-regression.ipynb </a>
 Logistic regression algorithm for 2 variables with Pandas.
 
 See basic theory in Andrew Ng course [<a href="https://www.coursera.org/learn/machine-learning/home/week/3">click</a>].
