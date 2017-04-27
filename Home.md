@@ -11,12 +11,25 @@ python >= 3.0, numpy >= 1.10, scipy>= 0.17, matplotlib>=1.5.1, 'sklearn>= 0.17.1
 
 Examples are readable with jupyter-notebook:
 
-* Logistic regression:
+1. Logistic regression. See basic theory in Andrew Ng course [<a href="https://www.coursera.org/learn/machine-learning/home/week/3">click</a>].
 
 1. <a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression.ipynb"> logistic-regression.ipynb </a>
 Logistic regression algorithm for 2 variables with Pandas.
 
-See basic theory in Andrew Ng course [<a href="https://www.coursera.org/learn/machine-learning/home/week/3">click</a>].
+
+
+<p>
+1. Logistic Regression: <br />
+<ul>
+  <li>Two categories and two features. Use of Pandas.
+  [<a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression.ipynb"> ipynb </a>].
+  </li>
+  <li>Multiple categories and two features (sciki-learn). 
+    [<a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression-sciki.ipynb"> ipynb </a>].
+  </li>
+</ul>
+</p>
+
 
 Work in progress...
 
