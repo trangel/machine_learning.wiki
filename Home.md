@@ -11,21 +11,20 @@ python >= 3.0, numpy >= 1.10, scipy>= 0.17, matplotlib>=1.5.1, 'sklearn>= 0.17.1
 
 Examples are readable with jupyter-notebook:
 
-1. Logistic regression. See basic theory in Andrew Ng course [<a href="https://www.coursera.org/learn/machine-learning/home/week/3">click</a>].
-
 <p>
-1. Logistic Regression: <br />
+1.  Classification using sklearn and Pandas. See basic theory of classification in Andrew Ng course [<a href="https://www.coursera.org/learn/machine-learning/home">click</a>].
+<br />
 <ul>
   <li>Two categories and two features. Use of Pandas.
   [<a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression.ipynb"> ipynb </a>].
   </li>
-  <li>Multiple categories and two features (sciki-learn). 
+  <li>Multiple categories and two features (sklearn). 
     [<a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression-sciki.ipynb"> ipynb </a>].
   </li>
-  <li>Multiple categories and features (sciki-learn). Testing the performance of various classifiers.
+  <li>Multiple categories and features (sklearn). Testing the performance of various classifiers.
     [<a href="https://github.com/trangel/Data-Science/blob/master/seeds-sciki-mfeatures.ipynb"> ipynb </a>].
   </li>
-  <li>Finding the important features with the Forest algorithm (sciki-learn).
+  <li>Finding the important features with the Forest algorithm (sklearn).
     [<a href="https://github.com/trangel/Data-Science/blob/master/plot_forest_importances.ipynb"> ipynb </a>].
   </li>
   <li>Putting everything to work to analyze a real dataset. Use of Pandas and sklearn, vectorize features, dimensionality reduction and precision score. 
