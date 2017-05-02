@@ -22,12 +22,15 @@ Examples are readable with jupyter-notebook:
   <li>Multiple categories and two features (sciki-learn). 
     [<a href="https://github.com/trangel/Data-Science/blob/master/logistic-regression-sciki.ipynb"> ipynb </a>].
   </li>
-  <li>Multiple cathegories and features (sciki-learn). Testing the performance of various classifiers.
+  <li>Multiple categories and features (sciki-learn). Testing the performance of various classifiers.
     [<a href="https://github.com/trangel/Data-Science/blob/master/seeds-sciki-mfeatures.ipynb"> ipynb </a>].
   </li>
   <li>Finding the important features with the Forest algorithm (sciki-learn).
     [<a href="https://github.com/trangel/Data-Science/blob/master/plot_forest_importances.ipynb"> ipynb </a>].
   </li>
+  <li>Putting everything to work to analyze a real dataset. Use of Pandas and sklearn, vectorize features, dimensionality reduction and precision score. 
+    [<a href="https://github.com/trangel/Data-Science/blob/master/UCL-adult-vectorizer.ipynb"> ipynb </a>].
+  </li>   
 </ul>
 </p>
 
