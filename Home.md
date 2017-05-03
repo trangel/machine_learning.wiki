@@ -27,7 +27,7 @@ Examples are readable with jupyter-notebook:
   <li>Finding the important features with the Forest algorithm (sklearn).
     [<a href="https://github.com/trangel/Data-Science/blob/master/plot_forest_importances.ipynb"> ipynb </a>].
   </li>
-  <li>Putting everything to work to analyze a real dataset. Use of Pandas and sklearn, vectorize features, dimensionality reduction and precision score. 
+  <li>Putting everything to work to analyze a real dataset. Use of Pandas and sklearn, vectorize features, precision score, and linear and polynomial regression. 
     [<a href="https://github.com/trangel/Data-Science/blob/master/UCL-adult-vectorizer.ipynb"> ipynb </a>].
   </li>   
 </ul>
