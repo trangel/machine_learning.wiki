@@ -30,6 +30,9 @@ Examples are readable with jupyter-notebook:
   <li>Putting everything to work to analyze a real dataset. Use of Pandas and sklearn, vectorize features, precision score, and linear and polynomial regression. 
     [<a href="https://github.com/trangel/Data-Science/blob/master/UCL-adult-vectorizer.ipynb"> ipynb </a>].
   </li>   
+  <li>Working with the MNIST dataset. Here I test the LDA and PCA dimensionality reduction to prepare the data for  linear and polynomial regression models.
+    [<a href="https://github.com/trangel/Data-Science/blob/master/MNIST-dimensionality-reduction.ipynb"> ipynb </a>].
+  </li>   
 </ul>
 </p>
 
