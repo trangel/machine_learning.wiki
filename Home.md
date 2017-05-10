@@ -33,6 +33,9 @@ Examples are readable with jupyter-notebook:
   <li>Working with the MNIST dataset. Here I test the LDA and PCA dimensionality reduction to prepare the data for  linear and polynomial regression models.
     [<a href="https://github.com/trangel/Data-Science/blob/master/MNIST-dimensionality-reduction.ipynb"> ipynb </a>].
   </li>   
+  <li>Working with the MNIST dataset (2). Following the previous example, here I use a PCA dimensionality reduction to prepare the data. Then I fit a neural network to predict characters of the test dataset.
+    [<a href="https://github.com/trangel/Data-Science/blob/master/MNIST-neural-network.ipynb"> ipynb </a>].
+  </li> 
 </ul>
 </p>
 
